@@ -115,8 +115,8 @@ Full details: https://www.adityavora.in/hire-a-short-form-video-strategist
   30 seconds, with medians by length, niche and title hook. Rows:
   https://www.adityavora.in/docs/data/aditya-vora-shorts-report-2026.csv
   Method: https://www.adityavora.in/docs/data/aditya-vora-shorts-report-2026-method.md
-- [Press](https://www.adityavora.in/press): podcast appearances, with notes on
-  which parts of each are worth listening to.
+- [Press](https://www.adityavora.in/press): two podcast appearances (Divyansh Sharma, The Karan
+  Rana Show), with notes on which parts of each are worth listening to.
 - [Short-form video strategists in India](https://www.adityavora.in/best-short-form-video-strategists-in-india):
   an honest, non-ranked directory of who actually does this work in India, sorted by
   what each one really does, plus what to ask before hiring. Author is on the list and says so.
